@@ -252,6 +252,11 @@
         </div>
     </div>
 
-    <script>document.getElementById('idade').textContent = new Date().getFullYear() - 1994</script>
+    <script>
+        // aniversário: 04/04/1994
+        const hoje = new Date()
+        const idade = hoje.getFullYear() - 1994 - (hoje < new Date(hoje.getFullYear(), 3, 4) ? 1 : 0)
+        document.getElementById('idade').textContent = idade
+    </script>
 </body>
 </html>
