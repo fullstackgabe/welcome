@@ -230,7 +230,7 @@ path {
     display: flex;
     gap: 30px;
     justify-content: center;
-    max-width: 1300px;
+    max-width: 1440px;
     margin: 0 auto;
     padding: 0 20px;
 }
@@ -293,7 +293,8 @@ path {
     color: #666;
     margin-bottom: 30px;
     line-height: 1.6;
-    max-width: 280px;
+    max-width: 240px;
+    min-height: 4.8em;
     text-wrap: balance;
 }
 
